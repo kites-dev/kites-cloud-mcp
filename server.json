@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.kites-dev/kites-cloud-mcp",
+  "name": "cloud.kites/mcp",
   "title": "kites.cloud",
   "description": "Deploy web apps, run security scans, and manage databases & domains on kites.cloud.",
   "websiteUrl": "https://kites.cloud",
